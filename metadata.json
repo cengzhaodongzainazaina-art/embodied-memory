@@ -1,0 +1,6 @@
+{
+  "name": "心印 · 记忆训练牌桌",
+  "description": "一款专注主动回忆的记忆力训练网页游戏，无需点选答案，只需轻点「我记得」或「不记得」即可完成节奏流畅的记忆训练与遗忘复盘。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
